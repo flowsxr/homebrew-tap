@@ -1,6 +1,6 @@
 cask "openclicky" do
-  version "0.13.2"
-  sha256 "37fd6f891ae2ab93868f64fcd7d898dad31287ed66eb78094203647d21d8849b"
+  version "0.14.0"
+  sha256 "2abca58ddd581d23ac6bbed4db9d9d831fec7ace8ed5644915fe46a83785220f"
 
   url "https://github.com/prasanthsasikumar/openclicky/releases/download/v#{version}/OpenClicky-#{version}.dmg"
   name "OpenClicky"
